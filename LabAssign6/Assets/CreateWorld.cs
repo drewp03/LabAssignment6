@@ -50,7 +50,7 @@ public class CreateWorld : MonoBehaviour
             GameObject cylinder = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
 
             //random position for each tree
-            float xPos = Random.Range(-5f, -1f);
+            float xPos = Random.Range(-4.8f, -1f);
             float zPos = Random.Range(-4f, 4f);
 
             cylinder.transform.position = new Vector3(xPos, 0.5f, zPos);

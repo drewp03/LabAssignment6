@@ -269,8 +269,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 931691aebcf43ff4b8cd07723180f637, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CreateWorld
-  sizeOfForest: 10
-  pyramidSize: 4
+  sizeOfForest: 26
+  pyramidSize: 3
   trees: []
   cubes: []
 --- !u!1 &410087039
